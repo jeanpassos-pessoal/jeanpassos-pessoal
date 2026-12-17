@@ -12,7 +12,7 @@
 ### 🧑‍💻 Sobre mim
 - 💻 Desenvolvedor apaixonado por tecnologia
 - 🌱 Sempre aprendendo algo novo
-- 🚀 Confira meus projetos e meu [portfólio](https://jeanpassos-pessoal.github.io)
+- 🚀 Transformando ideias em código
 
 ### 🛠️ Stack
 <p>
